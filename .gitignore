@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Data & outputs (never publish research data or results)
+data/
+output/
+*.parquet
+*.csv
+panel_cache/
+features_cache/
+
+# Secrets / config
+.env
+*.conf
+*.key
+.ssh/
+
+# OS
+.DS_Store
+Thumbs.db

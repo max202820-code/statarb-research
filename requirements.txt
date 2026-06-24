@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+statsmodels
+numba
+pyarrow
+scikit-learn
+# optional GPU acceleration (transparent CPU fallback if absent)
+# cupy-cuda12x
